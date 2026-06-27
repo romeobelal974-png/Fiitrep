@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitRep - تقرير اللياقة البدنية</title>
+    <!-- تضمين مكتبة Tailwind CSS للتصميم -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- تضمين مكتبة أيقونات Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-50 min-h-screen">
+
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50 px-4 py-3">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="dumbbell" class="w-8 h-8 text-emerald-500"></i>
+                <span class="text-xl font-bold tracking-wider text-emerald-500">FitRep</span>
+            </div>
+            <span class="text-sm text-slate-400">تقرير اللياقة البدنية</span>
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="max-w-6xl mx-auto px-4 py-8">
+        <!-- قسم الترحيب -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-extrabold mb-4 bg-gradient-to-r from-emerald-400 to-teal-500 bg-clip-text text-transparent">مرحباً بك في FitRep</h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto">منصتك الشخصية لمتابعة وتقييم مستوى لياقتك البدنية وتطوير أدائك الرياضي.</p>
+        </header>
+
+        <!-- كروت الميزات المتاحة -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl hover:border-emerald-500/50 transition">
+                <i data-lucide="activity" class="w-10 h-10 text-emerald-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">تتبع الأداء</h3>
+                <p class="text-slate-400 text-sm">سجل تمارينك اليومية وراقب تطور قوتك وتحملك بمرور الوقت.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl hover:border-emerald-500/50 transition">
+                <i data-lucide="trending-up" class="w-10 h-10 text-emerald-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">تقارير ذكية</h3>
+                <p class="text-slate-400 text-sm">احصل على إحصائيات بيانية دقيقة تلخص مستوى التزامك وتطور بنيتك الجسدية.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-slate-800 rounded-xl hover:border-emerald-500/50 transition">
+                <i data-lucide="calendar" class="w-10 h-10 text-emerald-500 mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">جداول مخصصة</h3>
+                <p class="text-slate-400 text-sm">تنظيم مرن لأيام التدريب والراحة بما يتناسب مع أهدافك الشخصية.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- تفعيل الأيقونات تلقائياً -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
